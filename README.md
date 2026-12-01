@@ -1,6 +1,6 @@
 # Birra Gemedi
 
-Portland, OR · **Open to remote n8n automation and API integration work**
+**AI Automation Engineer** · Portland, OR · **Open to remote work, or on-site in Portland**
 
 I build workflow automations and API integrations: Python and FastAPI services, n8n workflows (and Make or Zapier when that is the fit), REST APIs and webhooks, and practical AI with the OpenAI and Claude APIs, agents, and RAG.
 
@@ -11,7 +11,7 @@ English · Afaan Oromo · Amharic
 - **[AI Intake Automation](https://github.com/Birra3324/ai-intake-demo)** — FastAPI intake validation, SQL storage, optional LLM scoring, and n8n routing, with pytest and GitHub Actions.
 - **[Customer Operations Agent](https://github.com/Birra3324/customer-operations-agent)** — FastAPI agent with mock KB, CRM, and Slack tools, a handoff page, and an n8n bridge.
 - **[Company Knowledge Assistant](https://github.com/Birra3324/company-rag-assistant)** — Local hybrid retrieval, extractive answers with sources, and an offline eval.
-- **[Vision Music](https://github.com/Birra3324/visionmusicapp)** — Flutter listener app (playback, search, favorites), live at [www.visionmusic.et](https://www.visionmusic.et), built under [Vision Entertainment LLC](https://vision-ent.com/), which ended mid-2026.
+- **[Vision Music](https://github.com/Birra3324/visionmusicapp)** — Flutter listener app (playback, search, favorites), live at [www.visionmusic.et](https://www.visionmusic.et), built under [Vision Entertainment LLC](https://vision-ent.com/).
 
 ## Skills
 
